@@ -1,0 +1,23 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+body {
+    font-family: 'Poppins', sans-serif;
+}
+
+.category-card, .product-card {
+    transition: transform .2s;
+}
+
+.category-card:hover, .product-card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 4px 8px rgba(0,0,0,.1);
+}
+
+.add-to-cart-btn {
+    background-color: #ff6f61; /* A warm, friendly color */
+    border: none;
+}
+
+.add-to-cart-btn:hover {
+    background-color: #e65a50;
+}
